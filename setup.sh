@@ -1,5 +1,5 @@
 #!/bin/bash
- # ==== CONFIG VARIABLES ====
+ # === CONFIG VARIABLES ===
 
  # PW Legacy AWS server IP
  SERVER_IP="74.208.102.182"
@@ -40,7 +40,7 @@ require_sudo() {
     fi
 }
 
-# ==== STEP 1: Update /etc/hosts with AWS redirects ====
+# === STEP 1: Update /etc/hosts with AWS redirects ===
 
 echo "[STEP 1] Modifying /etc/hosts to redirect Pixel Worlds domains..."
 require_sudo
@@ -67,7 +67,7 @@ done
 
 echo "[STEP 1] /etc/hosts update complete."
 
-# ==== Trust the Pixel Legacy certificate ====
+# === Trust the Pixel Legacy certificate ===
 
 echo "[STEP 2] Adding Pixel Legacy RootCA certificate as trusted in the system..."
 
